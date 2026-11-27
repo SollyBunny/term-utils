@@ -2,7 +2,7 @@
 
 Terminal utilities/toys that I found interesting or useful enough to reimplement
 
-All made in C to be fast
+![Demo Gif](./demo.gif)
 
 ## Building
 
